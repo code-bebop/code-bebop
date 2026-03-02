@@ -1,6 +1,4 @@
-![header](https://capsule-render.vercel.app/api?type=slice&text=JiWoongIm&color=f7efe9&fontColor=7EA6AB)
-
-<h3 align="center">⚙ Tech</h3>
+<h1>프론트엔드 개발자임.. 요새 AI Agent 공부중임....</h1>
 
 <p align="center">
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=JavaScript&logoColor=black"/></a>
@@ -9,7 +7,7 @@
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=CSS3&logoColor=white"/></a>
 </p>
 
-<h3 align="center">✨ ME</h3>
+<h3 align="center">이건 취업하기 전에 작성하던 블로그 링크임.. 안 쓴지 4년됨</h3>
 
 <p align="center">
   <a href="https://velog.io/@code-bebop" target="_blank">
